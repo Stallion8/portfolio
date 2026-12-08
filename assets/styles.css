@@ -540,11 +540,11 @@ a.topbar__brand:hover {
 
 .topbar__nav a:hover,
 .topbar__nav a.active {
-  color: var(--cyan);
+  color: var(--white);
 }
 
 .topbar__nav a.active::before {
-  content: "// ";
+  content: "";
   color: var(--signal-red);
 }
 
