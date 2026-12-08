@@ -481,18 +481,7 @@ a.topbar__brand:hover {
   color: var(--cyan);
 }
 
-.brand-mark {
-  width: 7px; height: 7px;
-  border-radius: 1px;
-  background: var(--cyan);
-  flex-shrink: 0;
-  animation: brand-cycle 2.6s ease-in-out infinite;
-}
 
-@keyframes brand-cycle {
-  0%, 100% { background: var(--cyan); transform: rotate(0deg); box-shadow: 0 0 6px var(--cyan); }
-  50% { background: var(--signal-red); transform: rotate(45deg); box-shadow: 0 0 6px var(--signal-red); }
-}
 
 .brand-cursor {
   display: inline-block;
